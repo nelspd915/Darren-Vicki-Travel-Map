@@ -629,7 +629,7 @@
   {
     "location": "Mazeppa, MN",
     "coordinates": [-92.5452, 44.2722],
-    "visiting": "Larry & Loni Lemmerman (Judy's brother)",
+    "visiting": "Larry & Lonnie Lemmerman (Judy's brother)",
     "stayDuration": "short",
     "year": 2027,
     "arrive": "January 2027",
@@ -649,17 +649,6 @@
     "past": false
   },
   {
-    "location": "Olathe, KS",
-    "coordinates": [-94.8191, 38.8814],
-    "visiting": "Julie and Mitch",
-    "stayDuration": "short",
-    "year": 2027,
-    "arrive": "January 2027",
-    "depart": "January 2027",
-    "route": 3,
-    "past": false
-  },
-  {
     "location": "Colleyville, TX",
     "coordinates": [-97.1484, 32.8832],
     "visiting": "Carole Buys",
@@ -671,9 +660,42 @@
     "past": false
   },
   {
-    "location": "Hot Springs, AR",
-    "coordinates": [-93.0552, 34.5037],
+    "location": "Waco, TX",
+    "coordinates": [-97.1467, 31.5493],
+    "visiting": "",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "January 2027",
+    "depart": "January 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "Corpus Christi, TX",
+    "coordinates": [-97.3964, 27.8006],
+    "visiting": "",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "January 2027",
+    "depart": "January 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "South Padre Island, TX",
+    "coordinates": [-97.1672, 26.1118],
     "visiting": "Mike & Mandy",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "January 2027",
+    "depart": "January 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "Galveston, TX",
+    "coordinates": [-94.7977, 29.3013],
+    "visiting": "",
     "stayDuration": "short",
     "year": 2027,
     "arrive": "January 2027",
@@ -693,9 +715,42 @@
     "past": false
   },
   {
+    "location": "Lafayette, LA (Acadiana)",
+    "coordinates": [-92.0198, 30.2241],
+    "visiting": "Dan Romano",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "January 2027",
+    "depart": "January 2027",
+    "route": 3,
+    "past": false
+  },
+  {
     "location": "New Orleans, LA",
     "coordinates": [-90.0715, 29.9511],
     "visiting": "",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "January 2027",
+    "depart": "January 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "DeSoto National Forest, MS",
+    "coordinates": [-88.95, 31.05],
+    "visiting": "",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "January 2027",
+    "depart": "January 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "Lucedale, MS",
+    "coordinates": [-88.5878, 30.9252],
+    "visiting": "Keith Johnson",
     "stayDuration": "short",
     "year": 2027,
     "arrive": "January 2027",
@@ -729,6 +784,17 @@
     "location": "The Villages, FL",
     "coordinates": [-82.0091, 28.927],
     "visiting": "Ruth & Sam",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "February 2027",
+    "depart": "February 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "Tampa, FL",
+    "coordinates": [-82.4572, 27.9506],
+    "visiting": "Stacie Schaible",
     "stayDuration": "short",
     "year": 2027,
     "arrive": "February 2027",
@@ -836,6 +902,17 @@
     "past": false
   },
   {
+    "location": "Black Mountain, NC",
+    "coordinates": [-82.3216, 35.6179],
+    "visiting": "Jamie Martinez",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "April 2027",
+    "depart": "April 2027",
+    "route": 3,
+    "past": false
+  },
+  {
     "location": "Charlotte, NC",
     "coordinates": [-80.8431, 35.2271],
     "visiting": "Sharon & Brian Foote",
@@ -865,6 +942,28 @@
     "year": 2027,
     "arrive": "March 2027",
     "depart": "March 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "Apex, NC",
+    "coordinates": [-78.8503, 35.7327],
+    "visiting": "Scott & Jenny",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "April 2027",
+    "depart": "April 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "Roanoke, VA",
+    "coordinates": [-79.9414, 37.271],
+    "visiting": "Spencer Pierce",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "April 2027",
+    "depart": "April 2027",
     "route": 3,
     "past": false
   },

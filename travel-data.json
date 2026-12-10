@@ -66,9 +66,9 @@
     "past": false
   },
   {
-    "location": "Oklahoma City, OK",
-    "coordinates": [-97.5164, 35.4676],
-    "visiting": "Jackie Buys",
+    "location": "Hot Springs, AR",
+    "coordinates": [-93.0552, 34.5037],
+    "visiting": "Mike and Mandy",
     "stayDuration": "short",
     "year": 2026,
     "arrive": "January 2026",
@@ -641,6 +641,17 @@
     "location": "Kansas City, MO",
     "coordinates": [-94.5786, 39.0997],
     "visiting": "",
+    "stayDuration": "short",
+    "year": 2027,
+    "arrive": "January 2027",
+    "depart": "January 2027",
+    "route": 3,
+    "past": false
+  },
+  {
+    "location": "Hot Springs, AR",
+    "coordinates": [-93.0552, 34.5037],
+    "visiting": "Mike and Mandy",
     "stayDuration": "short",
     "year": 2027,
     "arrive": "January 2027",
